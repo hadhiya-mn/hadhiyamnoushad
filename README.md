@@ -127,7 +127,7 @@ photographers and graphic designers.
 
 ## 📫 Connect with Me
 
-- **LinkedIn:** [Hadhiya Mnoushad](https://linkedin.com/in/hadhiyamnoushad-b8341434a)
+- **LinkedIn:** https://www.linkedin.com/in/hadhiya-mn-b8341434a/
 - **GitHub:** [hadhiyamnoushad](https://github.com/hadhiya-mn)
 - **Email:** hadhiya344@gmail.com
 
